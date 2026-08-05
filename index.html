@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05070a" />
+    <meta name="description" content="Собор Тысячи Историй — архитектурная фантазия, которая собирается во время вашего путешествия." />
+    <title>Собор Тысячи Историй</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!--
+      THESIS: Архитектура помнит руку; вместо обычного hero собор буквально возникает из движения посетителя.
+      OWN-WORLD: Полуночный кобальт, свечной янтарь, слоновая кость; окна, арки, световые пластины.
+      STORY: Собрать оболочку, войти внутрь, услышать свет, открыть архив и зажечь последний огонь.
+      FIRST VIEWPORT: Полноэкранный фильм, тихая навигация, крупная глава слева и шкала сборки справа.
+      FORM: Кинематографическая процессия; асимметричные главы и полноэкранные комнаты вместо сетки карточек.
+    -->
+    <header class="topbar" aria-label="Навигация">
+      <a class="brand" href="#top" aria-label="К началу">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Собор<br />Тысячи Историй</span>
+      </a>
+      <div class="topbar-center" aria-hidden="true">Воображаемая архитектура · открыто всегда</div>
+      <a class="nav-action" href="#archive">Войти внутрь <span>↘</span></a>
+    </header>
+
+    <main id="top">
+      <section class="build" aria-label="Сборка собора по скроллу">
+        <div class="build-sticky">
+          <canvas id="build-canvas" aria-label="Собор постепенно собирается из кирпичиков"></canvas>
+          <div class="film-shade"></div>
+          <div class="chapter-stack" aria-live="polite">
+            <article class="chapter is-active" data-chapter="0">
+              <p class="chapter-kicker">Сначала — тишина</p>
+              <h1>Место ждёт<br />первый камень.</h1>
+              <p>Проведите вниз. Каждое движение оставит след.</p>
+            </article>
+            <article class="chapter" data-chapter="1">
+              <p class="chapter-kicker">Основание</p>
+              <h2>Земля учится<br />держать мечту.</h2>
+              <p>Светлая плита становится площадью для невозможного.</p>
+            </article>
+            <article class="chapter" data-chapter="2">
+              <p class="chapter-kicker">Аркада</p>
+              <h2>Воздух получает<br />свою форму.</h2>
+              <p>Проёмы повторяются, пока ритм не превращается в музыку.</p>
+            </article>
+            <article class="chapter" data-chapter="3">
+              <p class="chapter-kicker">Башни</p>
+              <h2>Город замечает<br />новый горизонт.</h2>
+              <p>Две вершины поднимают историю над столом.</p>
+            </article>
+            <article class="chapter" data-chapter="4">
+              <p class="chapter-kicker">Собор завершён</p>
+              <h2>Теперь откроем<br />то, что внутри.</h2>
+              <p>Финальный кирпич — не конец. Это ключ.</p>
+            </article>
+          </div>
+
+          <div class="build-progress" aria-hidden="true">
+            <span class="progress-label">Сборка</span>
+            <div class="progress-track"><i></i></div>
+            <span class="progress-value">00</span>
+          </div>
+          <div class="scroll-cue" aria-hidden="true"><span></span> листайте</div>
+        </div>
+      </section>
+
+      <section class="threshold" id="after-build">
+        <div class="threshold-studs" aria-hidden="true"></div>
+        <div class="brick-relic threshold-key" aria-hidden="true"></div>
+        <div class="threshold-copy reveal">
+          <p class="chapter-kicker">Фасад готов · вход открыт</p>
+          <h2>Снаружи собор<br />уже собран.<br /><em>Внутри — только<br />начинается.</em></h2>
+          <p class="threshold-explain">Четыре маленьких хранителя приглашают пройти через центральную арку. За ней кирпичики перестают быть моделью и становятся целым миром.</p>
+          <a class="threshold-link" href="#nave">Пройти через арку <span>↓</span></a>
+        </div>
+        <div class="portal-wrap reveal" aria-hidden="true">
+          <div class="arch-window">
+            <img src="/assets/cathedral-nave.avif" alt="" />
+            <div class="portal-glow"></div>
+          </div>
+          <div class="brick-visitor visitor-one"></div>
+          <div class="brick-visitor visitor-two"></div>
+        </div>
+      </section>
+
+      <section class="nave scene" id="nave" aria-label="Внутренний зал собора">
+        <img src="/assets/cathedral-nave.avif" alt="Воображаемый зал собора из светлых кирпичиков в синем и янтарном свете" loading="lazy" decoding="async" />
+        <div class="scene-veil"></div>
+        <div class="brick-relic nave-rosette" aria-hidden="true"></div>
+        <div class="nave-copy reveal">
+          <p class="chapter-kicker">Зал преломлённого света</p>
+          <h2>Днём здесь<br />звучат цвета.</h2>
+          <p>Каждое окно хранит оттенок истории, которой ещё не случилось. Сделайте шаг — и свет выберет новую.</p>
+        </div>
+        <div class="light-meter" aria-hidden="true"><span>сумерки</span><i></i><span>сияние</span></div>
+      </section>
+
+      <section class="echoes" aria-label="Три голоса собора">
+        <div class="echo-visitor brick-visitor visitor-three" aria-hidden="true"></div>
+        <div class="brick-relic echo-bricks" aria-hidden="true"></div>
+        <div class="echo-intro reveal">
+          <p class="chapter-kicker">Собор отвечает</p>
+          <h2>Коснитесь<br />его голосов.</h2>
+          <p class="echo-instruction">Звук создаётся прямо в браузере. Включите громкость и нажмите на любой голос.</p>
+        </div>
+        <div class="echo-list">
+          <article class="echo reveal" data-voice="foundation">
+            <span class="echo-number">I</span>
+            <h3>Шорох<br />основания</h3>
+            <p>Низкий, тёплый звук — будто стол помнит вес первой детали.</p>
+            <div class="sound-state" aria-live="polite">готов слушать</div>
+            <button type="button" data-sound="foundation" aria-label="Воспроизвести шорох основания">Слушать <span>◎</span></button>
+          </article>
+          <article class="echo reveal" data-voice="choir">
+            <span class="echo-number">II</span>
+            <h3>Хор<br />проёмов</h3>
+            <p>Воздух проходит сквозь арки и возвращается уже мелодией.</p>
+            <div class="sound-state" aria-live="polite">готов слушать</div>
+            <button type="button" data-sound="choir" aria-label="Воспроизвести хор проёмов">Слушать <span>◎</span></button>
+          </article>
+          <article class="echo reveal" data-voice="bell">
+            <span class="echo-number">III</span>
+            <h3>Звон<br />вершин</h3>
+            <p>Самая высокая нота рождается там, где заканчивается форма.</p>
+            <div class="sound-state" aria-live="polite">готов слушать</div>
+            <button type="button" data-sound="bell" aria-label="Воспроизвести звон вершин">Слушать <span>◎</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="archive scene" id="archive" aria-label="Архив несбывшихся построек">
+        <img src="/assets/archive-gallery.avif" alt="Ночной архив миниатюрных светящихся построек внутри кирпичного собора" loading="lazy" decoding="async" />
+        <div class="scene-veil"></div>
+        <div class="brick-relic archive-lantern" aria-hidden="true"></div>
+        <div class="archive-title reveal">
+          <p class="chapter-kicker">Архив несбывшихся построек</p>
+          <h2>Здесь хранят<br />то, что однажды<br />почти придумали.</h2>
+        </div>
+        <div class="relic-note reveal">
+          <span>Экспонат без имени</span>
+          <p>Одна башня, три окна и место для вашей версии.</p>
+        </div>
+      </section>
+
+      <section class="finale">
+        <img class="finale-cathedral" src="/assets/cathedral-nave.avif" alt="Освещённый кирпичный собор" loading="lazy" decoding="async" />
+        <div class="finale-windows" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="finale-visitor brick-visitor visitor-four" aria-hidden="true"></div>
+        <div class="finale-orbit" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="finale-copy reveal">
+          <p class="chapter-kicker">Последний огонь</p>
+          <h2>Собор собран.<br />История — нет.</h2>
+          <p>Оставьте внутри одну искру. Она станет первым светом для следующего посетителя.</p>
+          <button class="light-button" type="button"><span>Зажечь весь собор</span><i aria-hidden="true"></i></button>
+        </div>
+        <div class="finale-status" aria-live="polite">Сегодня внутри горит <strong>1000</strong> воображаемых огней</div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Собор Тысячи Историй</div>
+      <p>Вымышленное место, собранное по-настоящему.</p>
+      <a href="#top">Вернуться к первому камню ↑</a>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
