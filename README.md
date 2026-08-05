@@ -15,6 +15,10 @@ npm run dev
 npm run build
 ```
 
+## Деплой на Vercel
+
+Импортируйте репозиторий в Vercel. Параметры установки, сборки, папка `dist`, версия Node.js и кэширование изображений уже описаны в `vercel.json` и `package.json`.
+
 ---
 
 # Codex Agent Playbook for Sergey Lapin
